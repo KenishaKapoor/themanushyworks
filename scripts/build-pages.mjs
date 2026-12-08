@@ -157,7 +157,7 @@ ${marquee(["notebooks", "greeting cards", "gift wrap", "project files", "envelop
   <div class="twist-flow">
     <p class="reveal"><strong>Not your generic shop.</strong> We customise to your liking. <em class="signoff">Your idea, our glue gun.</em></p>
     <p class="reveal"><strong>Need something instant?</strong> Visit in store at Dwarka Sector 6.</p>
-    <p class="reveal"><strong>Your one-stop shop</strong> for loved ones <mark class="hl hl-sooth">or</mark> rushed ones. <em class="signoff">We don&apos;t ask which one you are.</em></p>
+    <p class="reveal"><strong>Your one-stop shop</strong> for loved ones <em>or</em> rushed ones. <em class="signoff">We don&apos;t ask which one you are.</em></p>
   </div>
 </section>
 
@@ -257,9 +257,9 @@ const projects = `
 <section class="steps" aria-labelledby="steps-title">
   <h2 id="steps-title" class="display-md reveal">Three steps, zero panic.</h2>
   <ol class="steps-list">
-    <li class="reveal"><strong>Tell us the brief.</strong> Subject, pages, theme, deadline. <em class="signoff">Screenshots of the teacher&apos;s instructions welcome.</em></li>
-    <li class="reveal"><strong>Pick the decoration level.</strong> Minimal, semi or fully decorated.</li>
-    <li class="reveal"><strong>Collect it.</strong> Usually ready in 3&ndash;4 days to a week. <em class="signoff">Then take all the credit.</em></li>
+    <li class="reveal"><span><strong>Tell us the brief.</strong> Subject, pages, theme, deadline. <em class="signoff">Screenshots of the teacher&apos;s instructions welcome.</em></span></li>
+    <li class="reveal"><span><strong>Pick the decoration level.</strong> Minimal, semi or fully decorated.</span></li>
+    <li class="reveal"><span><strong>Collect it.</strong> Usually ready in 3&ndash;4 days to a week. <em class="signoff">Then take all the credit.</em></span></li>
   </ol>
 </section>`;
 

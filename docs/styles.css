@@ -253,7 +253,7 @@ main > section { display: flex; flex-direction: column; gap: 1.25rem; }
 .make-list li:hover { transform: rotate(-3deg) scale(1.04); }
 .steps-list { margin: 0; padding: 0; list-style: none; counter-reset: s; display: flex; flex-direction: column; gap: 1.5rem; }
 .steps-list li { counter-increment: s; display: grid; grid-template-columns: auto 1fr; column-gap: 1.25rem; font-size: 1.15rem; align-items: baseline; }
-.steps-list li::before { content: counter(s); grid-row: span 2; font-family: var(--head); font-weight: 800; font-size: 3rem; line-height: 1; color: var(--wisteria); }
+.steps-list li::before { content: counter(s); font-family: var(--head); font-weight: 800; font-size: 3rem; line-height: 1; color: var(--wisteria); }
 
 /* Pricing */
 .prices { max-width: 760px; }
